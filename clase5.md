@@ -11,6 +11,8 @@ print : escribe un string human redable (ASCII) text
 [transmisor RF punky](http://www.glacialwanderer.com/hobbyrobotics/?p=291).  
 
 
+[tutorial de ladyada](http://ladyada.net/learn/arduino/lesson4.html).  
+
 ## otra data
 
 [la memoria del arduino](https://www.arduino.cc/en/Tutorial/Memory).  
