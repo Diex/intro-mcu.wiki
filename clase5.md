@@ -1,6 +1,7 @@
 #Comunicaciones
 
 [la codificiación de texto y la tabla ASCII](http://www.asciitable.com/).  
+[la clase Serial](https://www.arduino.cc/en/Reference/Serial).  
 
 1) ejemplo ASCII Table
 write: envia un byte
@@ -12,6 +13,9 @@ print : escribe un string human redable (ASCII) text
 
 
 [tutorial de ladyada](http://ladyada.net/learn/arduino/lesson4.html).  
+[firmata](http://www.firmata.org/wiki/Main_Page).  
+
+[receptor ir](https://arduino-info.wikispaces.com/IR-RemoteControl).  
 
 ## otra data
 
