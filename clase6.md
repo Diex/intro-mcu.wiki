@@ -31,3 +31,13 @@ print : escribe un string human redable (ASCII) text
 
 [la memoria del arduino](https://www.arduino.cc/en/Tutorial/Memory).  
 [satelites con arduino](https://www.kickstarter.com/projects/575960623/ardusat-your-arduino-experiment-in-space).  
+
+
+
+
+
+[unas imagenes](http://www.keywild.com/arduino/gallery.htm).  
+[arduino y PWM](https://www.arduino.cc/en/Tutorial/PWM).  
+
+[ethernet shield para conectar arduino a un router](https://www.amazon.com/SunFounder-Ethernet-Shield-W5100-Arduino/dp/B00HG82V1A?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-d-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B00HG82V1A).  
+[processing en javascript](https://p5js.org/reference/).  

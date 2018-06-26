@@ -1,4 +1,4 @@
-clase 2:
+#computadoras
 
 ## brevísima historia de la informática:
 
@@ -58,3 +58,9 @@ en general los encuentros son con proyección y ejemplos ya preparados. de cualq
 + tester o multímetro (en principio cualquiera sirve)  
 + una computadora (mac, pc, linux... da igual. hay software para todos los os)  
 + placa (al menos una, en cualquiera de sus versiones)  
+
+[alicate de microcorte](https://duckduckgo.com/?q=alicate+de+microcorte&atb=v68-1__&iax=1&ia=images).  
+[destornilladores](https://duckduckgo.com/?q=destorniladores&atb=v68-1__&iax=1&ia=images).  
+[soldador y soporte](https://duckduckgo.com/?q=soldador+40W&atb=v68-1__&iar=images&iax=1&ia=images&iai=http%3A%2F%2Fmlv-s2-p.mlstatic.com%2F630911-MLV20658788609_042016-O.jpg).  
+[estaño](https://duckduckgo.com/?q=esta%C3%B1o+rollo&atb=v68-1__&iar=images&iax=1&ia=images).  
+[tester o multimetro](http://articulo.mercadolibre.com.ar/MLA-650010928-multimetro-digital-temperatura-capacidad-frecuencia-m890g-_JM).  
