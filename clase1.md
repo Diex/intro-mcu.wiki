@@ -15,11 +15,16 @@ y las [pautas de seguridad según edenor](http://www.edenor.com.ar/cms/files/SP/
 
 [la analogía hidraúlica nos permite entender mejor el asunto](http://centrodeartigo.com/articulos-educativos/article_9991.html)  
 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/0ILuCAUzNWI/0.jpg)](https://www.youtube.com/embed/0ILuCAUzNWI "Analogía Hidráulica")
+
+
+
+
 [como usar el multímetro/tester](http://es.wikipedia.org/wiki/Mult%C3%ADmetro) como voltímetro y amperímetro.  
 
 vean el tutorial de [afrotech](http://afrotechmods.com/tutorials/2011/11/27/multimeter-tutorial/) que además de medir corriente y voltage, mide continuidad y resistencia. muy importante entender todas las magnitudes y cómo medirlas en la práctica.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0ILuCAUzNWI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 
 ## circuitos básicos:  
