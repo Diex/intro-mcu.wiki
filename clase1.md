@@ -12,19 +12,18 @@ y las [pautas de seguridad según edenor](http://www.edenor.com.ar/cms/files/SP/
 
 [que es tensión](http://es.wikipedia.org/wiki/Tensi%C3%B3n_(electricidad)) y 
 [que es corriente](http://es.wikipedia.org/wiki/Corriente_el%C3%A9ctrica)
-
 [la analogía hidraúlica nos permite entender mejor el asunto](http://centrodeartigo.com/articulos-educativos/article_9991.html)  
 
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/0ILuCAUzNWI/0.jpg)](https://www.youtube.com/embed/0ILuCAUzNWI "Analogía Hidráulica")
 
 
-
-
 [como usar el multímetro/tester](http://es.wikipedia.org/wiki/Mult%C3%ADmetro) como voltímetro y amperímetro.  
 
 vean el tutorial de [afrotech](http://afrotechmods.com/tutorials/2011/11/27/multimeter-tutorial/) que además de medir corriente y voltage, mide continuidad y resistencia. muy importante entender todas las magnitudes y cómo medirlas en la práctica.
 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/f1cKwbszgsU/0.jpg)](https://www.youtube.com/watch?v=f1cKwbszgsU "Ley de Ohm explicada")
 
 
 ## circuitos básicos:  
