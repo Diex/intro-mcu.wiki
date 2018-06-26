@@ -1,14 +1,10 @@
-introduccion a los MCU:
-
-clase 1:
-
 #introducción.
 
-# energía eléctrica:
+## energía eléctrica:
 
-como se distribuye la energía eléctrica y que cuidados que hay que tener para [no electrocutarse.](http://es.wikipedia.org/wiki/Instalaci%C3%B3n_el%C3%A9ctrica). aquí un apunte [mas completo.](http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena7/unidad_instalaciones_electricas_indice.html)  
+Como se distribuye la energía eléctrica y que cuidados que hay que tener para [no electrocutarse.](http://es.wikipedia.org/wiki/Instalaci%C3%B3n_el%C3%A9ctrica). aquí un apunte [mas completo.](http://recursostic.educacion.es/secundaria/edad/4esotecnologia/quincena7/unidad_instalaciones_electricas_indice.html)  
 
-efectos de la [corriente en el cuerpo humano.](https://www.osha.gov/SLTC/etools/construction_sp/electrical_incidents/eleccurrent.html)  
+efectos de la [corriente en el cuerpo humano.](https://losmundosdebrana.com/2014/11/25/efectos-de-la-corriente-electrica-en-el-cuerpo-humano-ii-la-edad-de-la-gran-potencia/)  
 y las [pautas de seguridad según edenor](http://www.edenor.com.ar/cms/files/SP/riesgoElectrico.pdf) (muy importante). alli se habla de los tiempos de exposición a la corriente eléctrica y sus consecuencias.
 
 
@@ -22,6 +18,9 @@ y las [pautas de seguridad según edenor](http://www.edenor.com.ar/cms/files/SP/
 [como usar el multímetro/tester](http://es.wikipedia.org/wiki/Mult%C3%ADmetro) como voltímetro y amperímetro.  
 
 vean el tutorial de [afrotech](http://afrotechmods.com/tutorials/2011/11/27/multimeter-tutorial/) que además de medir corriente y voltage, mide continuidad y resistencia. muy importante entender todas las magnitudes y cómo medirlas en la práctica.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0ILuCAUzNWI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
 
 ## circuitos básicos:  
 

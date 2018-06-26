@@ -58,7 +58,7 @@ UNIDAD 3. Aplicaciones y usos de los microcontroladores en el arte contemporáne
 
 ## Bibliografía Obligatoria
 
-[Tutoriales arduino](https://www.arduino.cc/en/Tutorial/HomePage)
-[Referencia](https://www.arduino.cc/en/Reference/HomePage)
-[Tom Igoe Physical Computing](http://tigoe.net/pcomp/)
-[Physical Computing](http://itp.nyu.edu/~dbo3/physical/physical.html)
+[Tutoriales arduino](https://www.arduino.cc/en/Tutorial/HomePage)   
+[Referencia](https://www.arduino.cc/en/Reference/HomePage)   
+[Tom Igoe Physical Computing](http://tigoe.net/pcomp/)   
+[Physical Computing](http://itp.nyu.edu/~dbo3/physical/physical.html)   
