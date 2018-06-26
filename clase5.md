@@ -2,11 +2,11 @@
 
 [los pines de salida en arduino](https://www.arduino.cc/en/Tutorial/DigitalPins).   
 
-*Properties of Pins Configured as OUTPUT*
+*Propiedades de los pines configurados como SALIDA*
 
-*Pins configured as OUTPUT with pinMode() are said to be in a low-impedance state. This means that they can provide a substantial amount of current to other circuits. Atmega pins can source (provide positive current) or sink (provide negative current) up to 40 mA (milliamps) of current to other devices/circuits. This is enough current to brightly light up an LED (don't forget the series resistor), or run many sensors, for example, but not enough current to run most relays, solenoids, or motors.*
+*Los pines configurados como OUTPUT con pinMode () se dice que están en un estado de baja impedancia. Esto significa que pueden proporcionar una cantidad sustancial de corriente a otros circuitos. Los pines Atmega pueden proporcionar (corriente positiva) o tomar (corriente negativa) hasta 40 mA (miliamperios) de corriente a otros dispositivos / circuitos. Esta es suficiente corriente para iluminar brillantemente un LED (no olvidar la resistencia en serie), o ejecutar muchos sensores, por ejemplo, pero no es suficiente corriente para hacer funcionar la mayoría de los relés, solenoides o motores.*
 
-*Short circuits on Arduino pins, or attempting to run high current devices from them, can damage or destroy the output transistors in the pin, or damage the entire Atmega chip. Often this will result in a "dead" pin in the microcontroller but the remaining chip will still function adequately. For this reason it is a good idea to connect OUTPUT pins to other devices with 470Ω or 1k resistors, unless maximum current draw from the pins is required for a particular application.*
+*Los cortocircuitos en los pines Arduino, o el intento de encender dispositivos de alta corriente desde ellos, pueden dañar o destruir los transistores de salida en el pin, o dañar todo el chip Atmega. A menudo, esto dará como resultado un pin "muerto" en el microcontrolador, pero el chip restante seguirá funcionando adecuadamente. Por esta razón, es una buena idea conectar las clavijas OUTPUT a otros dispositivos con resistencias de 470Ω o 1k, a menos que se requiera el máximo consumo de corriente de las clavijas para una aplicación en particular.*
 
 
 ### transistores
@@ -17,7 +17,12 @@ cómo los pines del arduino no están diseñados para entregar corriente (sino s
  utilizaremos transistores en el modo conocido como "corte y saturación".  
 
 [tutorial sobre como usar un transistor](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/transistors)  	
-[y un video que explica con detalle el funcionamiento del transistor en corte y saturación](https://www.youtube.com/watch?v=lkvGYqe4lns)  
+
+y un video que explica con detalle el funcionamiento del transistor en corte y saturación:
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/lkvGYqe4lns/0.jpg)](https://www.youtube.com/watch?v=lkvGYqe4lns "Transistores")
+
+
 [como calcular el transistor en corte/saturación según la carga](http://www.sqlskills.com/blogs/paulselec/post/arduino-figuring-out-transistors-and-associated-resistors.aspx)  
 
 cualquier transistor NPN hace el truco. (2N3904, BC548, BC337, etc)	
@@ -41,4 +46,4 @@ anteriormente armaba el dispositivo pero ahora lo compro [ya armado](http://list
 [los mosfets](https://es.wikipedia.org/wiki/Transistor_de_efecto_de_campo_metal-%C3%B3xido-semiconductor) son una especie de transistores muy particulares. solo ON/OFF y no consumen corriente en la base (que en realidad es un GATE).
 
 [el IRF510 se banca mas de 5A](http://www.radiotechnika.hu/images/IRF510.pdf).  
-[este "amplificador" usa mosfets](https://www.dled.com.ar/amplificador-rgb-144w-12vdc-3-canales) por lo que puedo conectar las entradas directamente a los pines de mi arduuno para controlar tira de led de 12 V.
+
