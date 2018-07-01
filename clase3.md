@@ -1,6 +1,6 @@
-#input
+# input
 
-##Pines de entrada y salida:
+## Pines de entrada y salida:
 
 los pines del arduino pueden ser "leidos" desde el código para determinar el estado de un sensor digital o pueden configurarse de manera tal que uno puede desde el código escribir en el pin un estado de voltage alto o bajo.  Cabe destacar que el modo de funcionamiento del pin puede ser modificado en cualquier momento en que sea necesario teniendo en cuenta las cuestiones eléctricas relativas a como ese pin esta involucrado en el circuito eléctrico.
 
